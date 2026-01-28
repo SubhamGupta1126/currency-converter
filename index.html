@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Exchange</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Currency Converter</h1>
+        <div class="box1">
+            <p>Enter Ammount</p>
+            <input type="text" name="ammount">
+        </div>
+        <div class="box2">
+            <div class=" c c1">
+                <p>From</p>
+                <div class="c1a">
+                    <div class="c1aa">
+                        <img src="https://flagsapi.com/US/flat/64.png">
+                    </div>
+                    <div class="c1ab">
+                        <select>
+                            
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class=" c c2">
+                <img src="data:image/png;base64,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">
+            </div>
+            <div class=" c c3">
+                <p>To</p>
+                <div class="c1a">
+                    <div class="c1aa">
+                        <img src="https://flagsapi.com/US/flat/64.png">
+                    </div>
+                    <div class="c1bb">
+                        <select>
+                        
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="box3">
+            <p>1 USD = 1 USD</p>
+        </div>
+        <div class="box4">
+            <p>Get Exchange Rate</p>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
